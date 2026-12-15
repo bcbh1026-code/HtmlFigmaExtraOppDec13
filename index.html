@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Training for all</title>
     <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
     
   </head>
   <body>
@@ -35,7 +36,9 @@
           placeholder="Search"
           aria-label="Search"
         />
-        <a href="#join" class="btn btn-green btn-small">Become member</a>
+        
+        <button type="button" id="beMemberBtn" class="btn btn-green btn-small" >Become member</button>
+        <p id="beMemberMsg"></p>
       </div>
     </header>
 
@@ -49,7 +52,9 @@
           <h1>Welcome to MOVA</h1>
           <div class="hero-buttons">
             <a href="#join" class="btn btn-green">Become member</a>
-            <a href="#centers" class="btn btn-outline-green">Find Center</a>
+            
+            <button type="button" id="centerBtn" class="btn btn-outline-green">Find Center</button>
+            <p id="centerMsg"></p>
           </div>
         </div>
       </section>
@@ -121,7 +126,9 @@
           We have very good group activity in the MOVA. We have trained trainers
           and its worthy.
         </p>
-        <a href="#" class="btn btn-purple btn-small">See times</a>
+        
+        <button type="button" id="seeTimeBtn" class="btn btn-purple btn-small">See times</button>
+        <p id="seeTimeMsg"></p>
       </div>
     </section>
 
@@ -133,8 +140,12 @@
           We have very good group activity in the MOVA. We have trained trainers
           and its worthy.
         </p>
-        <a href="#" class="btn btn-purple btn-small">Book time</a>
+        
+        <button type="button" id="bookTimeBtn" class="btn btn-purple btn-small">Book time</button>
+        <p id="bookTimeMsg"></p>
+        
       </div>
+
     </section>
 
  <!-- FOOTER -->
