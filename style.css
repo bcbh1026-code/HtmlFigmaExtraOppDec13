@@ -351,3 +351,42 @@ a {
   transform: translateY(-2px);
   opacity: 0.9;
 }
+
+/* for smaller screens */
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 20px;
+  }
+
+  .hero img {
+    height: 160px;
+  }
+
+  /* Stats: one per row */
+  .stat-card {
+    width: 100%;
+  }
+
+  .testimonials {
+    padding: 16px;
+  }
+  .testimonial-box {
+    padding: 20px;
+  }
+
+  /* Footer columns stack */
+  .footer {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  /* Easier to tap */
+  .btn {
+    padding: 12px 20px;
+  }
+  .dot {
+    width: 14px;
+    height: 14px;
+  }
+}
