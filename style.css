@@ -337,6 +337,7 @@ a {
 }
 .footer-col p {
   font-size: 13px;
+  margin-top: 1px;
 }
 
 /* footer hover */
@@ -350,6 +351,21 @@ a {
 .footer-col h4:hover {
   transform: translateY(-2px);
   opacity: 0.9;
+}
+
+.footer-icons-col p {
+  font-size: 10px;
+}
+.bottom-right-icons {
+  top: 30px;
+  left: 5px;
+  width: 30px; /* Adjust size as needed */
+  height: auto;
+  gap: 50px;
+  z-index: 1000; /* Ensures it stays above other elements */
+}
+.bottom-right-icon1 {
+  gap: 20px;
 }
 
 /* for smaller screens */
